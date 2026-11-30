@@ -1,37 +1,44 @@
 {
-  "last_updated": "2026-11-28 06:15:39",
+  "last_updated": "2026-12-01 04:31:47",
   "stock_prices": {
     "tw_2330": {
-      "price": 2180.0,
-      "change": 35.0,
-      "change_percent": 1.63
+      "price": 2280.0,
+      "change": 100.0,
+      "change_percent": 4.59
     },
     "us_tsm": {
-      "price": 353.34,
-      "change": 11.0,
-      "change_percent": 3.21
+      "price": 366.48,
+      "change": 13.14,
+      "change_percent": 3.72
     }
   },
   "news": [
     {
-      "news_id": 6673758,
-      "title": "<mark>台積電</mark>擬在美布局第二座先進晶圓廠！美銀重申買進、目標價3260、隱含漲幅逾5成",
-      "summary": "美銀Haas Liu維持台積電「買進」，目標價3260元，看好估值具防禦空間。&#10;台積電擬投資226億美元於德州新廠，鎖定2奈米以下製程，規劃2028年動工、2031年投產。&#10;Liu稱AI營收與現金流支撐溢價，但仍有消費電子需求、製程延宕與AI資本支出回落風險。",
-      "publish_time": "2026-11-27 17:00:03",
-      "publish_timestamp": 1795770003,
-      "url": "https://news.cnyes.com/news/id/6673758",
+      "news_id": 6675673,
+      "title": "本週最後4天低檔甜甜價、鎖定被錯殺的大成長飆股、<mark>台積電</mark>、光聖⊕、華新科⊕、國巨",
+      "summary": "台股強勢反彈，盤中一度大漲1,900點、終場收41,119點，成交量擴增至9,968億元，站穩10日線並突破月線。&#10;OTC櫃買指數同步漲6.06%，外資11月賣超台股1.12兆元創單月新高，但融資去化、ETF與政策買盤支撐。",
+      "publish_time": "2026-11-30 17:46:18",
+      "publish_timestamp": 1796031978,
+      "url": "https://news.cnyes.com/news/id/6675673",
       "keywords": [
-        "現金流",
-        "美銀",
-        "台積電",
-        "買進",
-        "目標價",
-        "預期本益比",
-        "亞利桑那廠",
-        "德州新廠",
-        "JETI",
-        "2奈米",
-        "AI資本支出"
+        "倫元投顧",
+        "陳學進",
+        "趨勢分析",
+        "台股"
+      ]
+    },
+    {
+      "news_id": 6675660,
+      "title": "美股盤前晶片概念股普漲，美光漲 4.4%，<mark>台積電</mark>漲 3.6%",
+      "summary": "",
+      "publish_time": "2026-11-30 17:30:09",
+      "publish_timestamp": 1796031009,
+      "url": "https://news.cnyes.com/news/id/6675660",
+      "keywords": [
+        "RootData",
+        " 加密貨幣",
+        " 虛擬貨幣",
+        " BTC"
       ]
     },
     {
@@ -158,15 +165,6 @@
       "publish_time": "2026-11-10 21:52:10",
       "publish_timestamp": 1794318730,
       "url": "https://news.cnyes.com/news/id/6657982",
-      "keywords": []
-    },
-    {
-      "news_id": 6657981,
-      "title": "台積電:代子公司TSMC Partners, Ltd.公告擬投資OpenAI Group PBC",
-      "summary": "",
-      "publish_time": "2026-11-10 21:47:06",
-      "publish_timestamp": 1794318426,
-      "url": "https://news.cnyes.com/news/id/6657981",
       "keywords": []
     }
   ]
