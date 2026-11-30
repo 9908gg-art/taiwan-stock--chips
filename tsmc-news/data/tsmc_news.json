@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-01 04:31:47",
+  "last_updated": "2026-12-01 07:37:41",
   "stock_prices": {
     "tw_2330": {
       "price": 2280.0,
@@ -7,9 +7,9 @@
       "change_percent": 4.59
     },
     "us_tsm": {
-      "price": 366.48,
-      "change": 13.14,
-      "change_percent": 3.72
+      "price": 365.37,
+      "change": 12.03,
+      "change_percent": 3.4
     }
   },
   "news": [
