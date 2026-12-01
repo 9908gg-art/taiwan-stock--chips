@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-01 07:37:41",
+  "last_updated": "2026-12-01 12:11:56",
   "stock_prices": {
     "tw_2330": {
-      "price": 2280.0,
-      "change": 100.0,
-      "change_percent": 4.59
+      "price": 2300.0,
+      "change": 20.0,
+      "change_percent": 0.88
     },
     "us_tsm": {
       "price": 365.37,
@@ -25,20 +25,6 @@
         "陳學進",
         "趨勢分析",
         "台股"
-      ]
-    },
-    {
-      "news_id": 6675660,
-      "title": "美股盤前晶片概念股普漲，美光漲 4.4%，<mark>台積電</mark>漲 3.6%",
-      "summary": "",
-      "publish_time": "2026-11-30 17:30:09",
-      "publish_timestamp": 1796031009,
-      "url": "https://news.cnyes.com/news/id/6675660",
-      "keywords": [
-        "RootData",
-        " 加密貨幣",
-        " 虛擬貨幣",
-        " BTC"
       ]
     },
     {
