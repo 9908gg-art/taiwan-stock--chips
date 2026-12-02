@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-28 06:15:36",
+  "last_updated": "2026-12-02 12:45:02",
   "history": [
     {
       "date": "2026-06-24",
@@ -4245,6 +4245,88 @@
         "trust": 912,
         "dealer": 592,
         "total": -7206
+      },
+      "ai_summary": "無 AI 分析數據（請先於 .env 設定 gemini_api_key）"
+    },
+    {
+      "date": "2026-11-30",
+      "tse_summary": {
+        "foreign": 342.55,
+        "trust": 124.37,
+        "dealer": 69.93,
+        "total": 536.85
+      },
+      "tpex_summary": {
+        "foreign": 72.91,
+        "trust": 44.16,
+        "dealer": 10.96,
+        "total": 128.03
+      },
+      "combined_summary": {
+        "foreign": 415.46,
+        "trust": 168.53,
+        "dealer": 80.89,
+        "total": 664.88
+      },
+      "gov_banks": {
+        "net_buy": -16.88,
+        "date": "2026-12-01"
+      },
+      "margin_trading": {
+        "margin_balance_change": 8.93,
+        "margin_balance_total": 4310.65,
+        "short_balance_change": 3385,
+        "short_balance_total": 188175
+      },
+      "trading_volume": {
+        "tse_volume": 10444.33
+      },
+      "tsmc_chips": {
+        "foreign": 3663,
+        "trust": 1292,
+        "dealer": 145,
+        "total": 5101
+      },
+      "ai_summary": "無 AI 分析數據（請先於 .env 設定 gemini_api_key）"
+    },
+    {
+      "date": "2026-12-01",
+      "tse_summary": {
+        "foreign": 17.61,
+        "trust": 245.84,
+        "dealer": 2.0,
+        "total": 265.44
+      },
+      "tpex_summary": {
+        "foreign": 79.8,
+        "trust": 40.3,
+        "dealer": 3.9,
+        "total": 124.0
+      },
+      "combined_summary": {
+        "foreign": 97.41,
+        "trust": 286.14,
+        "dealer": 5.89,
+        "total": 389.45
+      },
+      "gov_banks": {
+        "net_buy": -16.88,
+        "date": "2026-12-01"
+      },
+      "margin_trading": {
+        "margin_balance_change": 29.88,
+        "margin_balance_total": 4340.52,
+        "short_balance_change": 2452,
+        "short_balance_total": 190624
+      },
+      "trading_volume": {
+        "tse_volume": 10428.33
+      },
+      "tsmc_chips": {
+        "foreign": -1149,
+        "trust": -490,
+        "dealer": 186,
+        "total": -1453
       },
       "ai_summary": "無 AI 分析數據（請先於 .env 設定 gemini_api_key）"
     }
