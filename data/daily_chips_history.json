@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-02 12:45:02",
+  "last_updated": "2026-12-02 16:07:39",
   "history": [
     {
       "date": "2026-06-24",
@@ -4327,6 +4327,47 @@
         "trust": -490,
         "dealer": 186,
         "total": -1453
+      },
+      "ai_summary": "無 AI 分析數據（請先於 .env 設定 gemini_api_key）"
+    },
+    {
+      "date": "2026-12-02",
+      "tse_summary": {
+        "foreign": -2.67,
+        "trust": 49.01,
+        "dealer": -56.95,
+        "total": -10.61
+      },
+      "tpex_summary": {
+        "foreign": -27.6,
+        "trust": 63.2,
+        "dealer": -19.96,
+        "total": 15.63
+      },
+      "combined_summary": {
+        "foreign": -30.27,
+        "trust": 112.2,
+        "dealer": -76.91,
+        "total": 5.02
+      },
+      "gov_banks": {
+        "net_buy": -16.88,
+        "date": "2026-12-01"
+      },
+      "margin_trading": {
+        "margin_balance_change": 0.0,
+        "margin_balance_total": 0.0,
+        "short_balance_change": 0,
+        "short_balance_total": 0
+      },
+      "trading_volume": {
+        "tse_volume": 10198.75
+      },
+      "tsmc_chips": {
+        "foreign": 6172,
+        "trust": -338,
+        "dealer": -402,
+        "total": 5431
       },
       "ai_summary": "無 AI 分析數據（請先於 .env 設定 gemini_api_key）"
     }
