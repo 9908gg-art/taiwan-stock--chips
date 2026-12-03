@@ -1,94 +1,60 @@
 {
-  "last_updated": "2026-12-02 19:56:59",
+  "last_updated": "2026-12-03 17:14:17",
   "stock_prices": {
     "tw_2330": {
-      "price": 2310.0,
-      "change": 30.0,
-      "change_percent": 1.32
+      "price": 2315.0,
+      "change": 5.0,
+      "change_percent": 0.22
     },
     "us_tsm": {
-      "price": 378.32,
-      "change": 12.95,
-      "change_percent": 3.54
+      "price": 370.61,
+      "change": -7.71,
+      "change_percent": -2.04
     }
   },
   "news": [
     {
-      "news_id": 6678321,
-      "title": "台股下跌288點 外資調節記憶體及成熟製程族群 反手敲進<mark>台積電</mark>",
+      "news_id": 6679375,
+      "title": "盤後速報 - <mark>台積電</mark>(2330)下週(12月10日)除息7元，預估參考價2308.0元",
       "summary": "",
-      "publish_time": "2026-12-02 18:08:47",
-      "publish_timestamp": 1796206127,
-      "url": "https://news.cnyes.com/news/id/6678321",
+      "publish_time": "2026-12-03 17:05:41",
+      "publish_timestamp": 1796288741,
+      "url": "https://news.cnyes.com/news/id/6679375",
       "keywords": [
         "台股",
-        "三大法人",
-        "外資",
-        "投信",
-        "記憶體",
-        "台積電"
+        "台股除權息",
+        "台股盤後",
+        "盤後速報"
       ]
     },
     {
-      "news_id": 6678331,
-      "title": "幣安將於明日上線台積電供應鏈相關3種美股以外的股票永續合約，最高支持20倍槓桿",
-      "summary": "",
-      "publish_time": "2026-12-02 18:05:08",
-      "publish_timestamp": 1796205908,
-      "url": "https://news.cnyes.com/news/id/6678331",
+      "news_id": 6679016,
+      "title": "Ayar Labs攜手聯發科 於<mark>台積電</mark>COUPE平台完成多款光學引擎設計定案",
+      "summary": "聯發科與Ayar Labs完成多款採台積電COUPE平台的光學引擎設計定案，將進入首批晶片送樣客戶評估。&#10;合作涵蓋OCI-MSA多世代規格，並納入單波長200 Gbps，鎖定AI資料中心高速光學互連。&#10;聯發科稱NPO/CPO成次世代AI基礎架構關鍵，雙方可望推出領先業界光學方案。",
+      "publish_time": "2026-12-03 10:50:59",
+      "publish_timestamp": 1796266259,
+      "url": "https://news.cnyes.com/news/id/6679016",
       "keywords": [
-        "律動財經",
-        " 加密貨幣",
-        " 虛擬貨幣",
-        " BTC"
-      ]
-    },
-    {
-      "news_id": 6678288,
-      "title": "反彈行情結束了嗎？鎖定被錯殺的大成長飆股、<mark>台積電</mark>、國巨、光聖、昇達科",
-      "summary": "台股早盤一度大漲1,105點至42,655點，終場收41,252點跌288點，盤中震盪1,760點&#10;外資台指期淨空單增601口至110,584口創新高，指數仍守10日線與月線，籌碼未明顯轉弱&#10;AI需求仍強，NVIDIA稱2027、2028年資本支出未見見頂；看好太空AI、ASIC、CPO、資安等族群",
-      "publish_time": "2026-12-02 17:46:30",
-      "publish_timestamp": 1796204790,
-      "url": "https://news.cnyes.com/news/id/6678288",
-      "keywords": [
-        "倫元投顧",
-        "陳學進分析師",
-        "趨勢分析",
-        "台股"
-      ]
-    },
-    {
-      "news_id": 6678149,
-      "title": "<mark>台積電</mark>免去澳洲設廠？詹方冠：台灣不能只有半導體 曝台澳紐擴大關鍵礦物與無人機合作",
-      "summary": "詹方冠出席澳紐商會2026年白皮書發表會，回應國安、能源、醫療與人才四大主軸。&#10;政府將關鍵礦物納入13項戰略產業，並深化台澳紐在無人機、地熱發電與供應鏈韌性合作。&#10;國發會稱近兩年健保預算皆以5.5%上限增加，修法放寬外國專業人才來台工作規範。",
-      "publish_time": "2026-12-02 15:44:07",
-      "publish_timestamp": 1796197447,
-      "url": "https://news.cnyes.com/news/id/6678149",
-      "keywords": [
-        "紐西蘭",
-        "白皮書",
-        "國發會",
-        "澳紐商會",
-        "三方",
-        "關鍵礦物",
-        "無人機",
+        "聯發科",
         "台積電",
-        "半導體",
-        "戰略產業"
+        "光學",
+        "CPO"
       ]
     },
     {
-      "news_id": 6678119,
-      "title": "〈台股盤後〉大怒神高低震盪1771點 <mark>台積電</mark>獨木難撐大盤跌288點收41252點",
+      "news_id": 6678935,
+      "title": "〈台股開盤〉台積電休息 PCB及被動元件出手相挺 開低後翻紅漲逾200點",
       "summary": "",
-      "publish_time": "2026-12-02 14:13:07",
-      "publish_timestamp": 1796191987,
-      "url": "https://news.cnyes.com/news/id/6678119",
+      "publish_time": "2026-12-03 09:35:38",
+      "publish_timestamp": 1796261738,
+      "url": "https://news.cnyes.com/news/id/6678935",
       "keywords": [
         "台股",
+        "台股開盤",
         "台積電",
         "輝達",
-        "黃仁勳"
+        "PCB",
+        "被動元件"
       ]
     },
     {
@@ -197,24 +163,6 @@
       "publish_time": "2026-11-10 21:56:11",
       "publish_timestamp": 1794318971,
       "url": "https://news.cnyes.com/news/id/6657984",
-      "keywords": []
-    },
-    {
-      "news_id": 6657983,
-      "title": "台積電:本公司捐贈台積電文教基金會",
-      "summary": "",
-      "publish_time": "2026-11-10 21:55:09",
-      "publish_timestamp": 1794318909,
-      "url": "https://news.cnyes.com/news/id/6657983",
-      "keywords": []
-    },
-    {
-      "news_id": 6657982,
-      "title": "台積電:公告本公司董事會決議辦理限制員工權利新股收回註銷減資事宜",
-      "summary": "",
-      "publish_time": "2026-11-10 21:52:10",
-      "publish_timestamp": 1794318730,
-      "url": "https://news.cnyes.com/news/id/6657982",
       "keywords": []
     }
   ]

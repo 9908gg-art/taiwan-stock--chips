@@ -1,35 +1,35 @@
 {
-  "date": "2026-12-02",
-  "updated_time": "2026-12-02 19:56:56",
+  "date": "2026-12-03",
+  "updated_time": "2026-12-03 17:14:14",
   "tsmc_chips": {
-    "foreign": 6172,
-    "trust": -347,
-    "dealer": -402,
-    "total": 5422
+    "foreign": -655,
+    "trust": -518,
+    "dealer": 58,
+    "total": -1115
   },
   "market_summary": {
     "tse": {
-      "foreign": -2.67,
-      "trust": 49.14,
-      "dealer": -56.95,
-      "total": -10.48
+      "foreign": 363.21,
+      "trust": 90.96,
+      "dealer": 72.3,
+      "total": 526.47
     },
     "tpex": {
-      "foreign": -27.6,
-      "trust": 62.48,
-      "dealer": -19.96,
-      "total": 14.92
+      "foreign": 35.71,
+      "trust": 25.82,
+      "dealer": 23.73,
+      "total": 85.26
     },
     "combined": {
-      "foreign": -30.27,
-      "trust": 111.62,
-      "dealer": -76.91,
-      "total": 4.44
+      "foreign": 398.92,
+      "trust": 116.78,
+      "dealer": 96.03,
+      "total": 611.73
     }
   },
   "gov_banks": {
-    "net_buy": -16.88,
-    "date": "2026-12-01"
+    "net_buy": 56.8,
+    "date": "2026-12-02"
   },
   "margin_trading": {
     "margin_balance_change": 0.0,
@@ -38,69 +38,69 @@
     "short_balance_total": 0
   },
   "trading_volume": {
-    "tse_volume": 10224.53
+    "tse_volume": 7798.95
   },
   "rankings": {
     "foreign_buy": [
       {
         "rank": 1,
-        "code": "00981A",
-        "name": "主動統一台股增長",
-        "volume": 39333
+        "code": "00406A",
+        "name": "主動中信台灣收益",
+        "volume": 260375
       },
       {
         "rank": 2,
-        "code": "00631L",
-        "name": "元大台灣50正2",
-        "volume": 25683
+        "code": "00981A",
+        "name": "主動統一台股增長",
+        "volume": 77208
       },
       {
         "rank": 3,
-        "code": "2882",
-        "name": "國泰金",
-        "volume": 25300
+        "code": "00403A",
+        "name": "主動統一升級50",
+        "volume": 57877
       },
       {
         "rank": 4,
-        "code": "00403A",
-        "name": "主動統一升級50",
-        "volume": 23247
+        "code": "009828",
+        "name": "中信台日韓PCB",
+        "volume": 26206
       },
       {
         "rank": 5,
-        "code": "2891",
-        "name": "中信金",
-        "volume": 21096
+        "code": "00631L",
+        "name": "元大台灣50正2",
+        "volume": 24453
       },
       {
         "rank": 6,
-        "code": "2355",
-        "name": "敬鵬",
-        "volume": 16644
+        "code": "2882",
+        "name": "國泰金",
+        "volume": 24356
       },
       {
         "rank": 7,
-        "code": "00896",
-        "name": "中信綠能及電動車",
-        "volume": 15092
+        "code": "00400A",
+        "name": "主動國泰動能高息",
+        "volume": 20735
       },
       {
         "rank": 8,
-        "code": "2603",
-        "name": "長榮",
-        "volume": 13408
+        "code": "2409",
+        "name": "友達",
+        "volume": 19602
       },
       {
         "rank": 9,
-        "code": "00685L",
-        "name": "群益臺灣加權正2",
-        "volume": 13040
+        "code": "2887",
+        "name": "台新新光金",
+        "volume": 16253
       },
       {
         "rank": 10,
-        "code": "00991A",
-        "name": "主動復華未來50",
-        "volume": 11125
+        "code": "00405A",
+        "name": "主動富邦台灣龍耀",
+        "volume": 15253
       }
     ],
     "foreign_sell": [
@@ -108,123 +108,123 @@
         "rank": 1,
         "code": "2892",
         "name": "第一金",
-        "volume": 49409
+        "volume": 49157
       },
       {
         "rank": 2,
         "code": "2890",
         "name": "永豐金",
-        "volume": 44143
+        "volume": 34384
       },
       {
         "rank": 3,
-        "code": "2886",
-        "name": "兆豐金",
-        "volume": 33312
+        "code": "2615",
+        "name": "萬海",
+        "volume": 22802
       },
       {
         "rank": 4,
-        "code": "2303",
-        "name": "聯電",
-        "volume": 32951
+        "code": "2886",
+        "name": "兆豐金",
+        "volume": 20099
       },
       {
         "rank": 5,
-        "code": "00919",
-        "name": "群益台灣精選高息",
-        "volume": 23411
+        "code": "1802",
+        "name": "台玻",
+        "volume": 12271
       },
       {
         "rank": 6,
         "code": "2610",
         "name": "華航",
-        "volume": 21704
+        "volume": 11761
       },
       {
         "rank": 7,
-        "code": "2344",
-        "name": "華邦電",
-        "volume": 17532
+        "code": "6282",
+        "name": "康舒",
+        "volume": 8031
       },
       {
         "rank": 8,
-        "code": "2883",
-        "name": "凱基金",
-        "volume": 17129
+        "code": "2884",
+        "name": "玉山金",
+        "volume": 7578
       },
       {
         "rank": 9,
-        "code": "2887",
-        "name": "台新新光金",
-        "volume": 12499
+        "code": "2881",
+        "name": "富邦金",
+        "volume": 7380
       },
       {
         "rank": 10,
-        "code": "00632R",
-        "name": "元大台灣50反1",
-        "volume": 12099
+        "code": "4916",
+        "name": "事欣科",
+        "volume": 7226
       }
     ],
     "trust_buy": [
       {
         "rank": 1,
-        "code": "2890",
-        "name": "永豐金",
-        "volume": 60755
+        "code": "2892",
+        "name": "第一金",
+        "volume": 56101
       },
       {
         "rank": 2,
-        "code": "2892",
-        "name": "第一金",
-        "volume": 51771
+        "code": "2890",
+        "name": "永豐金",
+        "volume": 49947
       },
       {
         "rank": 3,
         "code": "2886",
         "name": "兆豐金",
-        "volume": 47614
+        "volume": 27431
       },
       {
         "rank": 4,
-        "code": "2610",
-        "name": "華航",
-        "volume": 22733
+        "code": "2313",
+        "name": "華通",
+        "volume": 10522
       },
       {
         "rank": 5,
-        "code": "2303",
-        "name": "聯電",
-        "volume": 16067
+        "code": "2610",
+        "name": "華航",
+        "volume": 5186
       },
       {
         "rank": 6,
-        "code": "2883",
-        "name": "凱基金",
-        "volume": 13899
+        "code": "2801",
+        "name": "彰銀",
+        "volume": 5185
       },
       {
         "rank": 7,
-        "code": "2313",
-        "name": "華通",
-        "volume": 12110
+        "code": "00935",
+        "name": "野村臺灣新科技50",
+        "volume": 4470
       },
       {
         "rank": 8,
-        "code": "2609",
-        "name": "陽明",
-        "volume": 5964
+        "code": "2883",
+        "name": "凱基金",
+        "volume": 4183
       },
       {
         "rank": 9,
-        "code": "2027",
-        "name": "大成鋼",
-        "volume": 5809
+        "code": "2881",
+        "name": "富邦金",
+        "volume": 4081
       },
       {
         "rank": 10,
-        "code": "2618",
-        "name": "長榮航",
-        "volume": 5724
+        "code": "2027",
+        "name": "大成鋼",
+        "volume": 3600
       }
     ],
     "trust_sell": [
@@ -232,61 +232,61 @@
         "rank": 1,
         "code": "2882",
         "name": "國泰金",
-        "volume": 28956
+        "volume": 29985
       },
       {
         "rank": 2,
-        "code": "2891",
-        "name": "中信金",
-        "volume": 23168
+        "code": "2887",
+        "name": "台新新光金",
+        "volume": 12856
       },
       {
         "rank": 3,
-        "code": "5871",
-        "name": "中租-KY",
-        "volume": 15375
+        "code": "2891",
+        "name": "中信金",
+        "volume": 6994
       },
       {
         "rank": 4,
-        "code": "00991A",
-        "name": "主動復華未來50",
-        "volume": 15000
+        "code": "2303",
+        "name": "聯電",
+        "volume": 3741
       },
       {
         "rank": 5,
-        "code": "2603",
-        "name": "長榮",
-        "volume": 13782
+        "code": "3231",
+        "name": "緯創",
+        "volume": 3516
       },
       {
         "rank": 6,
-        "code": "2880",
-        "name": "華南金",
-        "volume": 10748
+        "code": "0052",
+        "name": "富邦科技",
+        "volume": 3300
       },
       {
         "rank": 7,
-        "code": "00631L",
-        "name": "元大台灣50正2",
-        "volume": 9046
+        "code": "8046",
+        "name": "南電",
+        "volume": 2542
       },
       {
         "rank": 8,
-        "code": "2356",
-        "name": "英業達",
-        "volume": 5186
+        "code": "2368",
+        "name": "金像電",
+        "volume": 2446
       },
       {
         "rank": 9,
-        "code": "8046",
-        "name": "南電",
-        "volume": 4304
+        "code": "2880",
+        "name": "華南金",
+        "volume": 2123
       },
       {
         "rank": 10,
-        "code": "00685L",
-        "name": "群益臺灣加權正2",
-        "volume": 2939
+        "code": "5876",
+        "name": "上海商銀",
+        "volume": 1523
       }
     ]
   },
