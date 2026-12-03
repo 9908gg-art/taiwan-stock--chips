@@ -1,44 +1,44 @@
 {
   "date": "2026-12-03",
-  "updated_time": "2026-12-03 17:14:14",
+  "updated_time": "2026-12-03 20:44:42",
   "tsmc_chips": {
     "foreign": -655,
-    "trust": -518,
+    "trust": -444,
     "dealer": 58,
-    "total": -1115
+    "total": -1041
   },
   "market_summary": {
     "tse": {
-      "foreign": 363.21,
-      "trust": 90.96,
+      "foreign": 343.77,
+      "trust": 92.32,
       "dealer": 72.3,
-      "total": 526.47
+      "total": 508.39
     },
     "tpex": {
       "foreign": 35.71,
-      "trust": 25.82,
+      "trust": 20.51,
       "dealer": 23.73,
-      "total": 85.26
+      "total": 79.95
     },
     "combined": {
-      "foreign": 398.92,
-      "trust": 116.78,
+      "foreign": 379.48,
+      "trust": 112.83,
       "dealer": 96.03,
-      "total": 611.73
+      "total": 588.34
     }
   },
   "gov_banks": {
-    "net_buy": 56.8,
-    "date": "2026-12-02"
+    "net_buy": -106.2,
+    "date": "2026-12-03"
   },
   "margin_trading": {
-    "margin_balance_change": 0.0,
-    "margin_balance_total": 0.0,
-    "short_balance_change": 0,
-    "short_balance_total": 0
+    "margin_balance_change": 37.12,
+    "margin_balance_total": 4378.92,
+    "short_balance_change": 4126,
+    "short_balance_total": 206446
   },
   "trading_volume": {
-    "tse_volume": 7798.95
+    "tse_volume": 7834.12
   },
   "rankings": {
     "foreign_buy": [
@@ -254,21 +254,21 @@
       },
       {
         "rank": 5,
-        "code": "3231",
-        "name": "緯創",
-        "volume": 3516
-      },
-      {
-        "rank": 6,
         "code": "0052",
         "name": "富邦科技",
         "volume": 3300
       },
       {
-        "rank": 7,
+        "rank": 6,
         "code": "8046",
         "name": "南電",
-        "volume": 2542
+        "volume": 2820
+      },
+      {
+        "rank": 7,
+        "code": "3231",
+        "name": "緯創",
+        "volume": 2468
       },
       {
         "rank": 8,
