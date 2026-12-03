@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-03 20:44:45",
+  "last_updated": "2026-12-04 00:04:20",
   "stock_prices": {
     "tw_2330": {
       "price": 2315.0,
@@ -7,9 +7,9 @@
       "change_percent": 0.22
     },
     "us_tsm": {
-      "price": 370.61,
-      "change": -7.71,
-      "change_percent": -2.04
+      "price": 381.18,
+      "change": 10.57,
+      "change_percent": 2.85
     }
   },
   "news": [
@@ -39,22 +39,6 @@
         "台積電",
         "光學",
         "CPO"
-      ]
-    },
-    {
-      "news_id": 6678935,
-      "title": "〈台股開盤〉台積電休息 PCB及被動元件出手相挺 開低後翻紅漲逾200點",
-      "summary": "",
-      "publish_time": "2026-12-03 09:35:38",
-      "publish_timestamp": 1796261738,
-      "url": "https://news.cnyes.com/news/id/6678935",
-      "keywords": [
-        "台股",
-        "台股開盤",
-        "台積電",
-        "輝達",
-        "PCB",
-        "被動元件"
       ]
     },
     {
