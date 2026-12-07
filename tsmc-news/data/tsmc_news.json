@@ -1,201 +1,44 @@
 {
-  "last_updated": "2026-12-05 05:34:48",
+  "last_updated": "2026-12-08 04:56:53",
   "stock_prices": {
     "tw_2330": {
-      "price": 2260.0,
-      "change": -55.0,
-      "change_percent": -2.38
+      "price": 2140.0,
+      "change": -120.0,
+      "change_percent": -5.31
     },
     "us_tsm": {
-      "price": 358.41,
-      "change": -17.64,
-      "change_percent": -4.69
+      "price": 340.6,
+      "change": -17.81,
+      "change_percent": -4.97
     }
   },
   "news": [
     {
-      "news_id": 6681214,
-      "title": "<mark>台積電</mark>再加碼千億美元！魏哲家：亞利桑那總投資擴至3650億美元",
-      "summary": "台積電亞利桑那州鳳凰城廠區P5動土，魏哲家稱AI需求推升晶片需求，產能仍供不應求。&#10;台積電將持續擴大美國製造布局，累計投資預計達3650億美元，並增加先進封裝產能。&#10;魏哲家感謝客戶、設備供應商、美國政府協助建廠，典禮並邀川普、庫克、蘇姿丰等出席。",
-      "publish_time": "2026-12-05 04:37:10",
-      "publish_timestamp": 1796416630,
-      "url": "https://news.cnyes.com/news/id/6681214",
-      "keywords": [
-        "蘇姿丰",
-        "庫克",
-        "川普",
-        "魏哲家",
-        "台積電",
-        "美股",
-        "美國",
-        "AI",
-        "晶片",
-        "先進封裝",
-        "亞利桑那州",
-        "鳳凰城廠區",
-        "P5"
-      ]
-    },
-    {
-      "news_id": 6681103,
-      "title": "<mark>台積電</mark>亞利桑那擴廠動土 魏哲家笑喊「沒晶圓可分了」 蘇姿丰一上台就要貨",
-      "summary": "台積電亞利桑那州廠區第五階段工程動土，整體投資計畫規模達 2,650 億美元。&#10;超微最高階 EPYC 處理器已在當地出貨數百萬顆。&#10;蘋果庫克、超微蘇姿丰、博通陳福陽及高通艾蒙到場致詞，輝達執行長黃仁勳缺席。",
-      "publish_time": "2026-12-05 04:23:51",
-      "publish_timestamp": 1796415831,
-      "url": "https://news.cnyes.com/news/id/6681103",
-      "keywords": [
-        "台積電",
-        "亞利桑那廠",
-        "魏哲家",
-        "蘇姿丰",
-        "超微",
-        "蘋果",
-        "晶圓產能",
-        "先進製程",
-        "2奈米",
-        "EPYC",
-        "TOP"
-      ]
-    },
-    {
-      "news_id": 6681038,
-      "title": "黃仁勳缺席台積電美廠動土！魏哲家：他派輝達團隊來了",
-      "summary": "黃仁勳未出席台積電亞利桑那第五期擴建動土，魏哲家證實他派輝達團隊到場，輝達稱其在加州總部處理業務&#10;台積電此次擴建屬 2650 億美元美國投資一環，魏哲家稱將創造4萬個營建工作與1.8萬個直接就業&#10;台積電亞利桑那已投產首廠、二廠預計2027年Q3量產，並評估德州擴產；川普稱台積電可能還會在德州設廠",
-      "publish_time": "2026-12-05 04:10:53",
-      "publish_timestamp": 1796415053,
-      "url": "https://news.cnyes.com/news/id/6681038",
-      "keywords": [
-        "台積電",
-        "黃仁勳",
-        "輝達",
-        "美股",
-        "晶片",
-        "川普"
-      ]
-    },
-    {
-      "news_id": 6680932,
-      "title": "盤中速報 - <mark>台積電</mark>ADR(TSM-US)大跌5.02%，報357.18美元",
+      "news_id": 6682945,
+      "title": "〈台股盤後〉台積電跌120元大盤重挫2077點失守3萬9 創史上第4大收盤跌點",
       "summary": "",
-      "publish_time": "2026-12-04 23:44:18",
-      "publish_timestamp": 1796399058,
-      "url": "https://news.cnyes.com/news/id/6680932",
+      "publish_time": "2026-12-07 17:16:10",
+      "publish_timestamp": 1796634970,
+      "url": "https://news.cnyes.com/news/id/6682945",
       "keywords": [
-        "美股",
-        "美股盤中",
-        "盤中速報",
-        "台積電ADR"
-      ]
-    },
-    {
-      "news_id": 6680852,
-      "title": "川普稱<mark>台積電</mark>可能在得州建設工廠",
-      "summary": "",
-      "publish_time": "2026-12-04 22:05:06",
-      "publish_timestamp": 1796393106,
-      "url": "https://news.cnyes.com/news/id/6680852",
-      "keywords": [
-        "律動財經",
-        " 加密貨幣",
-        " 虛擬貨幣",
-        " BTC"
-      ]
-    },
-    {
-      "news_id": 6680703,
-      "title": "護國群山加大全球布局 <mark>台積電</mark>、緯穎領軍對外投資逾23億美元",
-      "summary": "投審會今核准9件重大投資，僑外投資5件約604億7448萬元、對外投資4件約23億1269萬5039美元。&#10;沃旭集團3案合計注資520億元居僑外投資首位；高通以約25億7450萬元併購見臻科技。&#10;台積電斥資約18.8億美元與Sony在日本合資設廠；緯穎增資美國子公司2.5億美元擴AI伺服器。",
-      "publish_time": "2026-12-04 19:53:09",
-      "publish_timestamp": 1796385189,
-      "url": "https://news.cnyes.com/news/id/6680703",
-      "keywords": [
-        "丹麥",
-        "子公司",
-        "投審會",
-        "經濟部",
-        "僑外投資",
-        "赴美",
-        "美國",
-        "日本",
-        "台積電",
-        "沃旭",
-        "彰化風場"
-      ]
-    },
-    {
-      "news_id": 6680687,
-      "title": "川普親赴動土！<mark>台積電</mark>2650億美元美國布局再推進 下一站瞄準德州",
-      "summary": "川普將出席台積電亞利桑那州鳳凰城園區第五期擴建動土典禮，凸顯美國推動先進半導體製造回流。&#10;台積電美國總投資增至2,650億美元，亞利桑那州布局將涵蓋12座晶圓與先進封裝設施、1座研發中心。&#10;台積電也評估擴張至德州，並與馬斯克談Terafab；魏哲家證實雙方正討論。",
-      "publish_time": "2026-12-04 19:13:12",
-      "publish_timestamp": 1796382792,
-      "url": "https://news.cnyes.com/news/id/6680687",
-      "keywords": [
-        "台積電",
-        "美國",
-        "川普",
-        "動土",
-        "亞利桑那廠",
-        "投資",
-        "鳳凰城",
-        "晶片法",
-        "先進製程",
-        "先進封裝",
-        "黃仁勳",
-        "馬斯克",
-        "魏哲家",
-        "科技",
-        "產業",
-        "TOP"
-      ]
-    },
-    {
-      "news_id": 6680440,
-      "title": "晶片主管高喊「離不開<mark>台積電</mark>」！亞馬遜Trainium4敲定HBM4路線  正與三星、SK海力士談供貨",
-      "summary": "亞馬遜洽三星電子、SK海力士採購Trainium4所需HBM4、HBM4E，供貨協議未簽，明年下半年推出&#10;Bshara稱AWS離不開台積電魏哲家，台積電增強版2奈米優於預期，暫無新增晶圓代工夥伴&#10;TrendForce估2027記憶體價格降溫；分析師指客製化HBM強化綁定，估值重塑待下行週期驗證",
-      "publish_time": "2026-12-04 18:01:19",
-      "publish_timestamp": 1796378479,
-      "url": "https://news.cnyes.com/news/id/6680440",
-      "keywords": [
-        "aws",
-        "記憶體",
-        "Annapurna Labs",
-        "三星",
-        "SK海力士",
-        "Trainium4",
-        "HBM4",
-        "HBM4E",
-        "魏哲家",
-        "台積電",
-        "N2P製程",
-        "晶圓代工"
-      ]
-    },
-    {
-      "news_id": 6680422,
-      "title": "消息稱<mark>台積電</mark>將首次公開其1.4nm工藝的核心技術",
-      "summary": "",
-      "publish_time": "2026-12-04 16:05:07",
-      "publish_timestamp": 1796371507,
-      "url": "https://news.cnyes.com/news/id/6680422",
-      "keywords": [
-        "律動財經",
-        " 加密貨幣",
-        " 虛擬貨幣",
-        " BTC"
-      ]
-    },
-    {
-      "news_id": 6679375,
-      "title": "盤後速報 - 台積電(<mark>2330</mark>)下週(12月10日)除息7元，預估參考價2308.0元",
-      "summary": "",
-      "publish_time": "2026-12-03 17:05:41",
-      "publish_timestamp": 1796288741,
-      "url": "https://news.cnyes.com/news/id/6679375",
-      "keywords": [
-        "台股",
-        "台股除權息",
         "台股盤後",
-        "盤後速報"
+        "台積電",
+        "AI"
+      ]
+    },
+    {
+      "news_id": 6682785,
+      "title": "零股新制12月7日上路！<mark>台積電</mark>、0050跨世代最熱門 凱基證券APP助掌握盤中熱點",
+      "summary": "",
+      "publish_time": "2026-12-07 14:59:17",
+      "publish_timestamp": 1796626757,
+      "url": "https://news.cnyes.com/news/id/6682785",
+      "keywords": [
+        "凱基證券",
+        "券商動態",
+        "台積電",
+        "0050",
+        "零股"
       ]
     },
     {
@@ -224,20 +67,6 @@
       "publish_timestamp": 1795507819,
       "url": "https://news.cnyes.com/news/id/6672246",
       "keywords": []
-    },
-    {
-      "news_id": 6670443,
-      "title": "盤中速報 - 台積電(<mark>2330</mark>)股價拉至漲停，漲停價2230.0元，成交2,848張",
-      "summary": "",
-      "publish_time": "2026-11-24 09:00:09",
-      "publish_timestamp": 1795482009,
-      "url": "https://news.cnyes.com/news/id/6670443",
-      "keywords": [
-        "台股",
-        "台股盤中",
-        "盤中速報",
-        "盤中漲跌停"
-      ]
     },
     {
       "news_id": 6669265,
@@ -304,6 +133,24 @@
       "publish_time": "2026-11-10 21:56:11",
       "publish_timestamp": 1794318971,
       "url": "https://news.cnyes.com/news/id/6657984",
+      "keywords": []
+    },
+    {
+      "news_id": 6657983,
+      "title": "台積電:本公司捐贈台積電文教基金會",
+      "summary": "",
+      "publish_time": "2026-11-10 21:55:09",
+      "publish_timestamp": 1794318909,
+      "url": "https://news.cnyes.com/news/id/6657983",
+      "keywords": []
+    },
+    {
+      "news_id": 6657982,
+      "title": "台積電:公告本公司董事會決議辦理限制員工權利新股收回註銷減資事宜",
+      "summary": "",
+      "publish_time": "2026-11-10 21:52:10",
+      "publish_timestamp": 1794318730,
+      "url": "https://news.cnyes.com/news/id/6657982",
       "keywords": []
     }
   ]
