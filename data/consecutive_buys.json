@@ -1,40 +1,29 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "foreign_buy_streak_3d": [],
   "foreign_buy_streak_2d": [
     {
-      "code": "0052",
-      "name": "富邦科技",
+      "code": "2412",
+      "name": "中華電",
+      "streak": 2
+    },
+    {
+      "code": "009816",
+      "name": "凱基台灣TOP50",
       "streak": 2
     }
   ],
   "trust_buy_streak_3d": [
-    {
-      "code": "2892",
-      "name": "第一金",
-      "streak": 5
-    },
     {
       "code": "2610",
       "name": "華航",
       "streak": 5
     },
     {
-      "code": "2890",
-      "name": "永豐金",
+      "code": "2892",
+      "name": "第一金",
       "streak": 5
     }
   ],
-  "trust_buy_streak_2d": [
-    {
-      "code": "0050",
-      "name": "元大台灣50",
-      "streak": 2
-    },
-    {
-      "code": "2887",
-      "name": "台新新光金",
-      "streak": 2
-    }
-  ]
+  "trust_buy_streak_2d": []
 }

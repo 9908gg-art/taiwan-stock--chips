@@ -1,16 +1,109 @@
 {
-  "last_updated": "2026-12-09 08:18:56",
+  "last_updated": "2026-12-10 06:38:56",
   "stock_prices": {
     "tw_2330": {
-      "price": 2130.0,
+      "price": 2120.0,
       "change": -10.0,
       "change_percent": -0.47
     },
     "us_tsm": {
-      "price": 337.64,
-      "change": -3.16,
-      "change_percent": -0.93
+      "price": 341.43,
+      "change": 3.79,
+      "change_percent": 1.12
     }
   },
-  "news": []
+  "news": [
+    {
+      "news_id": 6677981,
+      "title": "〈台股盤前要聞〉台積電除息開盤預計蒸發逾55點、台達電11月營收719.59億元創同期高",
+      "summary": "",
+      "publish_time": "2026-12-10 05:10:03",
+      "publish_timestamp": 1796850603,
+      "url": "https://news.cnyes.com/news/id/6677981",
+      "keywords": [
+        "台股",
+        "台股盤前",
+        "摘要",
+        "台積電",
+        "台達電"
+      ]
+    },
+    {
+      "news_id": 6686263,
+      "title": "<mark>台積電</mark>明日除息 台股開盤預計蒸發逾55點",
+      "summary": "",
+      "publish_time": "2026-12-09 17:52:29",
+      "publish_timestamp": 1796809949,
+      "url": "https://news.cnyes.com/news/id/6686263",
+      "keywords": [
+        "台股",
+        "台積電",
+        "除息"
+      ]
+    },
+    {
+      "news_id": 6631217,
+      "title": "台積電:台積公司2026年第三季每股盈餘新台幣29.43元",
+      "summary": "",
+      "publish_time": "2026-10-15 15:21:38",
+      "publish_timestamp": 1792048898,
+      "url": "https://news.cnyes.com/news/id/6631217",
+      "keywords": []
+    },
+    {
+      "news_id": 6612689,
+      "title": "0922台股盤前｜台積電、聯發科與台達電三雄領軍，加權大漲 538.09 點收 47,718.84 點！綠能網通全面噴發，策略鎖定豪勉、聯傑、華經",
+      "summary": "",
+      "publish_time": "2026-09-22 08:47:10",
+      "publish_timestamp": 1790038030,
+      "url": "https://news.cnyes.com/news/id/6612689",
+      "keywords": [
+        "永豐證券",
+        "趨勢分析",
+        "台股盤前"
+      ]
+    },
+    {
+      "news_id": 6611753,
+      "title": "【優分析即時新聞】新應材(4749)8月營收創高年增41.95%，N2放量接棒、台積電獨供地位穩固",
+      "summary": "",
+      "publish_time": "2026-09-21 10:30:08",
+      "publish_timestamp": 1789957808,
+      "url": "https://news.cnyes.com/news/id/6611753",
+      "keywords": [
+        "新應材",
+        "KrF光阻卡",
+        "台積電N2",
+        "優分析"
+      ]
+    },
+    {
+      "news_id": 6609204,
+      "title": "0918台股盤前｜台積電狂飆、台塑四寶暴衝，加權指數大漲 439.10 點強登月線！塑膠原料與貨櫃航運強勢領攻，CCL 銅箔基板重挫回檔，法人目標價鎖定禾榮科、南亞、昇達科",
+      "summary": "",
+      "publish_time": "2026-09-18 08:10:06",
+      "publish_timestamp": 1789690206,
+      "url": "https://news.cnyes.com/news/id/6609204",
+      "keywords": [
+        "台股",
+        "投資",
+        "趨勢分析"
+      ]
+    },
+    {
+      "news_id": 6609020,
+      "title": "AI股新價值  台積電A14基地後年量產 先進製程大進補",
+      "summary": "全球半導體晶片代工龍頭台積電(2330)，為鞏固埃米級先進製程晶片的市場領先地位，加速推進中科四廠1.4奈米(簡稱A14)晶片建廠進度，其中P1廠建構進度順利預計明(2027)年4月完工試產，P2廠亦於同年底達成量產，中科整體四座1.4奈米晶圓廠，預計2028年第二季全數完工投入量產",
+      "publish_time": "2026-09-17 15:11:34",
+      "publish_timestamp": 1789629094,
+      "url": "https://news.cnyes.com/news/id/6609020",
+      "keywords": [
+        "張興華",
+        "台股",
+        "趨勢分析",
+        "AI",
+        "台積電"
+      ]
+    }
+  ]
 }
