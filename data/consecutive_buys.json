@@ -1,15 +1,15 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "foreign_buy_streak_3d": [],
   "foreign_buy_streak_2d": [
     {
-      "code": "2412",
-      "name": "中華電",
+      "code": "1301",
+      "name": "台塑",
       "streak": 2
     },
     {
-      "code": "009816",
-      "name": "凱基台灣TOP50",
+      "code": "2002",
+      "name": "中鋼",
       "streak": 2
     }
   ],
@@ -25,5 +25,16 @@
       "streak": 5
     }
   ],
-  "trust_buy_streak_2d": []
+  "trust_buy_streak_2d": [
+    {
+      "code": "2345",
+      "name": "智邦",
+      "streak": 2
+    },
+    {
+      "code": "2883",
+      "name": "凱基金",
+      "streak": 2
+    }
+  ]
 }
