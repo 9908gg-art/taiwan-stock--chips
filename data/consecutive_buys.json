@@ -1,23 +1,29 @@
 {
-  "date": "2026-12-10",
-  "foreign_buy_streak_3d": [],
-  "foreign_buy_streak_2d": [
+  "date": "2026-12-11",
+  "foreign_buy_streak_3d": [
     {
       "code": "1301",
       "name": "台塑",
+      "streak": 3
+    }
+  ],
+  "foreign_buy_streak_2d": [
+    {
+      "code": "2618",
+      "name": "長榮航",
       "streak": 2
     },
     {
-      "code": "2002",
-      "name": "中鋼",
+      "code": "00712",
+      "name": "復華富時不動產",
       "streak": 2
     }
   ],
   "trust_buy_streak_3d": [
     {
-      "code": "2610",
-      "name": "華航",
-      "streak": 5
+      "code": "2883",
+      "name": "凱基金",
+      "streak": 3
     },
     {
       "code": "2892",
@@ -25,16 +31,5 @@
       "streak": 5
     }
   ],
-  "trust_buy_streak_2d": [
-    {
-      "code": "2345",
-      "name": "智邦",
-      "streak": 2
-    },
-    {
-      "code": "2883",
-      "name": "凱基金",
-      "streak": 2
-    }
-  ]
+  "trust_buy_streak_2d": []
 }
