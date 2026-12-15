@@ -1,39 +1,40 @@
 {
-  "date": "2026-12-14",
-  "foreign_buy_streak_3d": [],
-  "foreign_buy_streak_2d": [
+  "date": "2026-12-15",
+  "foreign_buy_streak_3d": [
     {
       "code": "6505",
       "name": "台塑化",
+      "streak": 3
+    }
+  ],
+  "foreign_buy_streak_2d": [
+    {
+      "code": "4958",
+      "name": "臻鼎-KY",
       "streak": 2
     }
   ],
   "trust_buy_streak_3d": [
     {
-      "code": "2883",
-      "name": "凱基金",
-      "streak": 4
-    }
-  ],
-  "trust_buy_streak_2d": [
-    {
       "code": "2887",
       "name": "台新新光金",
-      "streak": 2
+      "streak": 3
+    },
+    {
+      "code": "2883",
+      "name": "凱基金",
+      "streak": 5
     },
     {
       "code": "2890",
       "name": "永豐金",
-      "streak": 2
-    },
+      "streak": 3
+    }
+  ],
+  "trust_buy_streak_2d": [
     {
-      "code": "2881",
-      "name": "富邦金",
-      "streak": 2
-    },
-    {
-      "code": "2886",
-      "name": "兆豐金",
+      "code": "6285",
+      "name": "啟碁",
       "streak": 2
     }
   ]
