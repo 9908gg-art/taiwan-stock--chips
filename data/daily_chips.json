@@ -1,41 +1,41 @@
 {
   "date": "2026-12-15",
-  "updated_time": "2026-12-15 18:57:11",
+  "updated_time": "2026-12-16 11:00:58",
   "tsmc_chips": {
     "foreign": -9501,
-    "trust": -1144,
+    "trust": -1110,
     "dealer": 1754,
-    "total": -8891
+    "total": -8858
   },
   "market_summary": {
     "tse": {
       "foreign": -89.77,
-      "trust": -213.99,
+      "trust": -198.7,
       "dealer": 5.33,
-      "total": -298.43
+      "total": -283.14
     },
     "tpex": {
       "foreign": 56.14,
-      "trust": -10.68,
+      "trust": -20.87,
       "dealer": 5.18,
-      "total": 50.65
+      "total": 40.45
     },
     "combined": {
       "foreign": -33.63,
-      "trust": -224.67,
+      "trust": -219.57,
       "dealer": 10.51,
-      "total": -247.78
+      "total": -242.69
     }
   },
   "gov_banks": {
-    "net_buy": -25.37,
-    "date": "2026-12-14"
+    "net_buy": 75.82,
+    "date": "2026-12-15"
   },
   "margin_trading": {
-    "margin_balance_change": 0.0,
-    "margin_balance_total": 0.0,
-    "short_balance_change": 0,
-    "short_balance_total": 0
+    "margin_balance_change": -16.08,
+    "margin_balance_total": 4180.46,
+    "short_balance_change": -11748,
+    "short_balance_total": 203620
   },
   "trading_volume": {
     "tse_volume": 6280.26
@@ -198,33 +198,33 @@
       },
       {
         "rank": 6,
+        "code": "6285",
+        "name": "啟碁",
+        "volume": 3324
+      },
+      {
+        "rank": 7,
         "code": "4938",
         "name": "和碩",
         "volume": 2873
       },
       {
-        "rank": 7,
+        "rank": 8,
         "code": "0056",
         "name": "元大高股息",
         "volume": 2635
       },
       {
-        "rank": 8,
+        "rank": 9,
         "code": "00685L",
         "name": "群益臺灣加權正2",
         "volume": 2560
       },
       {
-        "rank": 9,
+        "rank": 10,
         "code": "1402",
         "name": "遠東新",
         "volume": 2466
-      },
-      {
-        "rank": 10,
-        "code": "6285",
-        "name": "啟碁",
-        "volume": 1964
       }
     ],
     "trust_sell": [
@@ -238,7 +238,7 @@
         "rank": 2,
         "code": "2891",
         "name": "中信金",
-        "volume": 13419
+        "volume": 13776
       },
       {
         "rank": 3,
@@ -254,15 +254,15 @@
       },
       {
         "rank": 5,
-        "code": "3231",
-        "name": "緯創",
-        "volume": 7794
+        "code": "1303",
+        "name": "南亞",
+        "volume": 7824
       },
       {
         "rank": 6,
-        "code": "1303",
-        "name": "南亞",
-        "volume": 7752
+        "code": "3231",
+        "name": "緯創",
+        "volume": 7794
       },
       {
         "rank": 7,
@@ -278,15 +278,15 @@
       },
       {
         "rank": 9,
-        "code": "2368",
-        "name": "金像電",
-        "volume": 3625
+        "code": "3189",
+        "name": "景碩",
+        "volume": 4174
       },
       {
         "rank": 10,
-        "code": "4763",
-        "name": "材料*-KY",
-        "volume": 3549
+        "code": "2303",
+        "name": "聯電",
+        "volume": 3883
       }
     ]
   },
