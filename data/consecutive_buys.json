@@ -1,16 +1,15 @@
 {
-  "date": "2026-12-15",
-  "foreign_buy_streak_3d": [
-    {
-      "code": "6505",
-      "name": "台塑化",
-      "streak": 3
-    }
-  ],
+  "date": "2026-12-16",
+  "foreign_buy_streak_3d": [],
   "foreign_buy_streak_2d": [
     {
-      "code": "4958",
-      "name": "臻鼎-KY",
+      "code": "2618",
+      "name": "長榮航",
+      "streak": 2
+    },
+    {
+      "code": "00632R",
+      "name": "元大台灣50反1",
       "streak": 2
     }
   ],
@@ -18,7 +17,7 @@
     {
       "code": "2887",
       "name": "台新新光金",
-      "streak": 3
+      "streak": 4
     },
     {
       "code": "2883",
@@ -28,14 +27,8 @@
     {
       "code": "2890",
       "name": "永豐金",
-      "streak": 3
+      "streak": 4
     }
   ],
-  "trust_buy_streak_2d": [
-    {
-      "code": "6285",
-      "name": "啟碁",
-      "streak": 2
-    }
-  ]
+  "trust_buy_streak_2d": []
 }
