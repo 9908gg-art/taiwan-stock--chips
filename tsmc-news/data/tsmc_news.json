@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17 22:29:52",
+  "last_updated": "2026-12-18 00:48:18",
   "stock_prices": {
     "tw_2330": {
       "price": 2090.0,
@@ -7,9 +7,9 @@
       "change_percent": 3.47
     },
     "us_tsm": {
-      "price": 333.4,
-      "change": 15.99,
-      "change_percent": 5.04
+      "price": 353.91,
+      "change": 20.51,
+      "change_percent": 6.15
     }
   },
   "news": [
@@ -63,25 +63,6 @@
         "記憶體",
         "光通訊",
         "機器人"
-      ]
-    },
-    {
-      "news_id": 6696014,
-      "title": "聯發科傳擬混搭台積CoWoS與英特爾EMIB！Google TPU v10有望率先試水溫",
-      "summary": "傳聯發科研議在同一顆AI晶片結合台積電CoWoS與英特爾EMIB，Google TPU v10可望先試驗&#10;報導稱相關消息來自業界人士與聯發科近期專利申請，EMIB搭配CoWoS-L中介層&#10;TPU v10傳於2028年底至2029年Q1問世，記憶體容量上看288GB或512GB",
-      "publish_time": "2026-12-17 10:30:06",
-      "publish_timestamp": 1797474606,
-      "url": "https://news.cnyes.com/news/id/6696014",
-      "keywords": [
-        "封裝",
-        "台積電",
-        "記憶體",
-        "EMIB",
-        "英特爾",
-        "CoWoS",
-        "Google TPU v10",
-        "Google",
-        "晶粒"
       ]
     },
     {
