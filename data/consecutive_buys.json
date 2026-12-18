@@ -1,60 +1,35 @@
 {
-  "date": "2026-12-17",
-  "foreign_buy_streak_3d": [],
-  "foreign_buy_streak_2d": [
-    {
-      "code": "00406A",
-      "name": "主動中信台灣收益",
-      "streak": 2
-    },
+  "date": "2026-12-18",
+  "foreign_buy_streak_3d": [
     {
       "code": "2891",
       "name": "中信金",
-      "streak": 2
-    },
+      "streak": 3
+    }
+  ],
+  "foreign_buy_streak_2d": [
     {
-      "code": "1402",
-      "name": "遠東新",
+      "code": "00631L",
+      "name": "元大台灣50正2",
       "streak": 2
     }
   ],
   "trust_buy_streak_3d": [
     {
-      "code": "2883",
-      "name": "凱基金",
-      "streak": 5
-    }
-  ],
-  "trust_buy_streak_2d": [
+      "code": "3702",
+      "name": "大聯大",
+      "streak": 3
+    },
     {
       "code": "3036",
       "name": "文曄",
-      "streak": 2
-    },
-    {
-      "code": "3702",
-      "name": "大聯大",
-      "streak": 2
+      "streak": 3
     },
     {
       "code": "009804",
       "name": "聯邦台精彩50",
-      "streak": 2
-    },
-    {
-      "code": "2851",
-      "name": "中再保",
-      "streak": 2
-    },
-    {
-      "code": "2376",
-      "name": "技嘉",
-      "streak": 2
-    },
-    {
-      "code": "1229",
-      "name": "聯華",
-      "streak": 2
+      "streak": 3
     }
-  ]
+  ],
+  "trust_buy_streak_2d": []
 }
