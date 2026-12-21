@@ -1,16 +1,36 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-21",
   "foreign_buy_streak_3d": [
     {
       "code": "2891",
       "name": "中信金",
-      "streak": 3
+      "streak": 4
     }
   ],
   "foreign_buy_streak_2d": [
     {
-      "code": "00631L",
-      "name": "元大台灣50正2",
+      "code": "2880",
+      "name": "華南金",
+      "streak": 2
+    },
+    {
+      "code": "2886",
+      "name": "兆豐金",
+      "streak": 2
+    },
+    {
+      "code": "2618",
+      "name": "長榮航",
+      "streak": 2
+    },
+    {
+      "code": "2887",
+      "name": "台新新光金",
+      "streak": 2
+    },
+    {
+      "code": "2890",
+      "name": "永豐金",
       "streak": 2
     }
   ],
@@ -18,18 +38,49 @@
     {
       "code": "3702",
       "name": "大聯大",
-      "streak": 3
+      "streak": 4
     },
     {
       "code": "3036",
       "name": "文曄",
-      "streak": 3
+      "streak": 4
     },
     {
       "code": "009804",
       "name": "聯邦台精彩50",
-      "streak": 3
+      "streak": 4
     }
   ],
-  "trust_buy_streak_2d": []
+  "trust_buy_streak_2d": [
+    {
+      "code": "2303",
+      "name": "聯電",
+      "streak": 2
+    },
+    {
+      "code": "6505",
+      "name": "台塑化",
+      "streak": 2
+    },
+    {
+      "code": "2382",
+      "name": "廣達",
+      "streak": 2
+    },
+    {
+      "code": "3706",
+      "name": "神達",
+      "streak": 2
+    },
+    {
+      "code": "1301",
+      "name": "台塑",
+      "streak": 2
+    },
+    {
+      "code": "2317",
+      "name": "鴻海",
+      "streak": 2
+    }
+  ]
 }
