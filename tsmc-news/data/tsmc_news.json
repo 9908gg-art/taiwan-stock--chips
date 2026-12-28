@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-29 05:03:18",
+  "last_updated": "2026-12-29 07:35:57",
   "stock_prices": {
     "tw_2330": {
       "price": 2120.0,
@@ -7,12 +7,31 @@
       "change_percent": 0.0
     },
     "us_tsm": {
-      "price": 348.07,
-      "change": -0.04,
-      "change_percent": -0.01
+      "price": 348.03,
+      "change": -0.08,
+      "change_percent": -0.02
     }
   },
   "news": [
+    {
+      "news_id": 6707266,
+      "title": "SK海力士明年推3D堆疊DRAM原型 <mark>台積電</mark>封裝角色受矚",
+      "summary": "SK海力士將3D堆疊式DRAM命名為sHBM，目標2027年推出原型；三星、美光分別稱zHBM、vHBM，業界估2030年前後商用化。&#10;3D堆疊式DRAM將記憶體直上GPU，牽動台積電先進封裝分工，混合鍵合重要性升高；DensityAI需求也帶動開發。",
+      "publish_time": "2026-12-29 07:18:25",
+      "publish_timestamp": 1798499905,
+      "url": "https://news.cnyes.com/news/id/6707266",
+      "keywords": [
+        "SK海力士",
+        "台積電",
+        "封裝",
+        "sHBM",
+        "AI",
+        "記憶體",
+        "三星電子",
+        "GPU",
+        "美光"
+      ]
+    },
     {
       "news_id": 6707111,
       "title": "<mark>台積電</mark>美國廠買設備也要北京點頭？美中晶片戰4大極端情境曝光",
