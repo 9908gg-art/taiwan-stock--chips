@@ -1,18 +1,47 @@
 {
-  "last_updated": "2026-12-29 07:35:57",
+  "last_updated": "2026-12-29 23:55:43",
   "stock_prices": {
     "tw_2330": {
-      "price": 2120.0,
-      "change": 0.0,
-      "change_percent": 0.0
+      "price": 2140.0,
+      "change": 20.0,
+      "change_percent": 0.94
     },
     "us_tsm": {
-      "price": 348.03,
-      "change": -0.08,
-      "change_percent": -0.02
+      "price": 345.47,
+      "change": -2.56,
+      "change_percent": -0.74
     }
   },
   "news": [
+    {
+      "news_id": 6707469,
+      "title": "<mark>台積電</mark>先進製程明年擬再漲價5%至10%",
+      "summary": "",
+      "publish_time": "2026-12-29 10:05:11",
+      "publish_timestamp": 1798509911,
+      "url": "https://news.cnyes.com/news/id/6707469",
+      "keywords": [
+        "律動財經",
+        " 加密貨幣",
+        " 虛擬貨幣",
+        " BTC"
+      ]
+    },
+    {
+      "news_id": 6707411,
+      "title": "〈台股開盤〉台積電率被動元件、PCB及權值股走高 大盤站回38K",
+      "summary": "台股早盤攻克3萬8000點、漲逾400點，台積電一度漲25元；IC載板、PCB上游、機器人概念股走強。&#10;分析師看台股短線區間震盪、成交量為觀察重點，留意外資元月行情與台積電法說、CES題材。",
+      "publish_time": "2026-12-29 09:25:42",
+      "publish_timestamp": 1798507542,
+      "url": "https://news.cnyes.com/news/id/6707411",
+      "keywords": [
+        "台股開盤",
+        "台積電",
+        "欣興",
+        "台達電",
+        "TAN"
+      ]
+    },
     {
       "news_id": 6707266,
       "title": "SK海力士明年推3D堆疊DRAM原型 <mark>台積電</mark>封裝角色受矚",
@@ -60,42 +89,7 @@
         "封鎖",
         "科技",
         "產業",
-        "TOP"
-      ]
-    },
-    {
-      "news_id": 6706734,
-      "title": "〈ETF成分股調整〉00929換股聚焦半導體！<mark>台積電</mark>、群聯入列 鴻海、廣達遭剔除",
-      "summary": "",
-      "publish_time": "2026-12-28 18:13:05",
-      "publish_timestamp": 1798452785,
-      "url": "https://news.cnyes.com/news/id/6706734",
-      "keywords": [
-        "台股ETF",
-        "換股",
-        "成分股",
-        "00929"
-      ]
-    },
-    {
-      "news_id": 6706722,
-      "title": "搶1.7兆大餅！矽光子國家隊20廠成軍 上詮打入台積電CPO拚市占50%",
-      "summary": "經濟部攜聯發科、上詮等20家台廠攻矽光子1.7兆商機，目標2031年全球市占率由30%升至50%。&#10;斥資2億元建首座驗測實驗室，檢驗縮至1周、成本降逾20%，並布局12.8 Tbps與國際認證。",
-      "publish_time": "2026-12-28 18:02:56",
-      "publish_timestamp": 1798452176,
-      "url": "https://news.cnyes.com/news/id/6706722",
-      "keywords": [
-        "矽光子",
-        "台積電",
-        "CPO",
-        "聯發科",
-        "驗測",
-        "實驗室",
-        "上詮",
-        "國家隊",
-        "經濟部",
-        "龔明鑫",
-        "產業技術司",
+        "TOP",
         "TAN"
       ]
     },

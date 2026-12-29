@@ -1,55 +1,39 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "foreign_buy_streak_3d": [
-    {
-      "code": "2891",
-      "name": "中信金",
-      "streak": 5
-    },
     {
       "code": "2880",
       "name": "華南金",
       "streak": 5
-    },
-    {
-      "code": "2618",
-      "name": "長榮航",
-      "streak": 5
-    },
-    {
-      "code": "2886",
-      "name": "兆豐金",
-      "streak": 5
     }
   ],
-  "foreign_buy_streak_2d": [
-    {
-      "code": "00981A",
-      "name": "主動統一台股增長",
-      "streak": 2
-    }
-  ],
+  "foreign_buy_streak_2d": [],
   "trust_buy_streak_3d": [
-    {
-      "code": "3702",
-      "name": "大聯大",
-      "streak": 5
-    },
     {
       "code": "3036",
       "name": "文曄",
       "streak": 5
     },
     {
-      "code": "2882",
-      "name": "國泰金",
-      "streak": 4
+      "code": "2887",
+      "name": "台新新光金",
+      "streak": 3
     }
   ],
   "trust_buy_streak_2d": [
     {
-      "code": "2887",
-      "name": "台新新光金",
+      "code": "2353",
+      "name": "宏碁",
+      "streak": 2
+    },
+    {
+      "code": "009804",
+      "name": "聯邦台精彩50",
+      "streak": 2
+    },
+    {
+      "code": "2356",
+      "name": "英業達",
       "streak": 2
     }
   ]
