@@ -1,50 +1,34 @@
 {
-  "date": "2026-12-30",
-  "foreign_buy_streak_3d": [
-    {
-      "code": "2880",
-      "name": "華南金",
-      "streak": 5
-    }
-  ],
+  "date": "2026-12-31",
+  "foreign_buy_streak_3d": [],
   "foreign_buy_streak_2d": [
     {
-      "code": "2344",
-      "name": "華邦電",
+      "code": "009816",
+      "name": "凱基台灣TOP50",
+      "streak": 2
+    },
+    {
+      "code": "2603",
+      "name": "長榮",
       "streak": 2
     }
   ],
   "trust_buy_streak_3d": [
     {
-      "code": "2353",
-      "name": "宏碁",
+      "code": "4938",
+      "name": "和碩",
       "streak": 3
     },
     {
-      "code": "009804",
-      "name": "聯邦台精彩50",
-      "streak": 3
-    },
-    {
-      "code": "2887",
-      "name": "台新新光金",
-      "streak": 4
-    },
-    {
-      "code": "2356",
-      "name": "英業達",
+      "code": "2301",
+      "name": "光寶科",
       "streak": 3
     }
   ],
   "trust_buy_streak_2d": [
     {
-      "code": "4938",
-      "name": "和碩",
-      "streak": 2
-    },
-    {
-      "code": "2301",
-      "name": "光寶科",
+      "code": "2883",
+      "name": "凱基金",
       "streak": 2
     }
   ]
